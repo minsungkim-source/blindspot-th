@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-10-02T01:25:29.144549+00:00",
+ "generated_at": "2026-12-02T17:20:54.529955+00:00",
  "country": "TH",
  "admin_level": "ADM1",
  "n_units": 77,
  "money_unit": "baht",
  "digital_confidence": "missing",
  "degraded_sources": {
-  "nso_ict": "SourceUnavailable: NSO 카탈로그 API가 HTTP 418를 돌려줬다 (2026-08 기준 CloudWAF가 418로 차단 중)."
+  "nso_ict": "SourceUnavailable: NSO 카탈로그 API가 HTTP 403를 돌려줬다 (2026-08 기준 CloudWAF가 418로 차단 중)."
  },
  "sources": {
   "admin_ref": {
@@ -37,7 +37,7 @@
    "license": "NESDC — attribution required"
   },
   "osm_atm": {
-   "as_of": "2026-10-02T01:23:51Z",
+   "as_of": "2026-12-02T17:19:15Z",
    "grade": "C",
    "url": "https://www.openstreetmap.org/copyright",
    "license": "ODbL — © OpenStreetMap contributors"
